@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Study Planner</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>📚 Student Study Planner</h1>
+</header>
+
+<div class="container">
+
+<h2>Today's Tasks</h2>
+
+<div class="input-area">
+
+<input
+type="text"
+id="taskInput"
+placeholder="Enter Task">
+
+<button onclick="addTask()">
+Add
+</button>
+
+</div>
+
+<ul id="taskList">
+
+<li>
+Complete Web Fundamentals Project
+<button onclick="removeTask(this)">
+Delete
+</button>
+</li>
+
+<li>
+Practice Aptitude Questions
+<button onclick="removeTask(this)">
+Delete
+</button>
+</li>
+
+<li>
+Learn HTML and CSS
+<button onclick="removeTask(this)">
+Delete
+</button>
+</li>
+
+</ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
